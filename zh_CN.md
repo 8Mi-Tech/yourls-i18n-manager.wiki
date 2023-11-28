@@ -10,7 +10,8 @@
 
 ---
 ## 插件截图
-等会就有
+![截图_选择区域_20231128182813](https://github.com/8Mi-Tech/yourls-i18n-manager/assets/25455400/5957f26f-b8cb-456e-af32-ac4d7c813089)
+
 
 ---
 ## 安装教程
