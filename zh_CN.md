@@ -1,0 +1,23 @@
+# 适用于YOURLS的多语言管理插件 [![Listed in Awesome YOURLS!](https://img.shields.io/badge/Awesome-YOURLS-C5A3BE)](https://github.com/YOURLS/awesome-yourls/)
+- 需要安装 [YOURLS](https://yourls.org) 大于或等于`1.91`版本
+- 选择语言切换页面: [:cn:](./zh_CN) / [:us:](./en_US)
+- 当前页面语言为： :cn: [中文(简体)](./zh_CN)
+
+---
+## 插件描述
+- 一个允许根据用户浏览器使用的语言来判断所输出的语言
+- 允许启用与禁用某个语言（未加载的语言则以英语为主）`因为YOURLS主要就是英语`
+
+---
+## 插件截图
+等会就有
+
+---
+## 安装教程
+- 初始化：先修改`<yourls-path>/user/config.php`
+- 搜索关键词 `YOURLS_LANG`
+- 并整行替换成如下内容
+```php
+define( 'YOURLS_LANG', str_replace('-', '_', current(explode(',', isset($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? $_SERVER['HTTP_ACCEPT_LANGUAGE'] : ''))) );
+```
+- 初始化完毕后，就安装插件吧
