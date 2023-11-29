@@ -24,8 +24,8 @@ The following features need to be enabled
 ```php
 define( 'YOURLS_LANG', str_replace('-', '_', current(explode(',', isset($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? $_SERVER['HTTP_ACCEPT_LANGUAGE'] : ''))) );
 ```
-### 安装插件
-#### Linux直接安装
+### Installation of plug-ins
+#### Linux Direct Installation
 ```bash
 cd <yourls-path>/user/plugins # Go to the plugin folder
 mkdir yourls-i18n-manager ; cd yourls-i18n-manager
