@@ -15,10 +15,23 @@
 
 ---
 ## 安装教程
-- 初始化：先修改`<yourls-path>/user/config.php`
+### PHP功能组件
+需要开启如下功能
+- `curl`
+### 初始化：
+- 先修改`<yourls-path>/user/config.php`
 - 搜索关键词 `YOURLS_LANG`
 - 并整行替换成如下内容
 ```php
 define( 'YOURLS_LANG', str_replace('-', '_', current(explode(',', isset($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? $_SERVER['HTTP_ACCEPT_LANGUAGE'] : ''))) );
 ```
-- 初始化完毕后，就安装插件吧
+### 安装插件
+#### Linux直接安装
+```bash
+cd <yourls路径>/user/plugins #进入插件文件夹
+mkdir yourls-i18n-manager ; cd yourls-i18n-manager
+wget -Oplugin.php https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/plugin.php
+```
+### 启动插件
+- 到这一步了，还不知道怎么启动插件吗
+- 只要是下载成功，我相信你们是能加载成功插件的
