@@ -2,10 +2,10 @@
 
 [![Listed in Awesome YOURLS!](https://img.shields.io/badge/Awesome-YOURLS-C5A3BE)](https://github.com/YOURLS/awesome-yourls/)
 ![Build With Love](https://img.shields.io/badge/Build%20With-❤-FF0000)
-![GitHub License](https://img.shields.io/github/license/8Mi-Tech/yourls-i18n-manager)
-![GitHub tag (with filter)](https://img.shields.io/github/v/release/8Mi-Tech/yourls-i18n-manager)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/8Mi-Tech/yourls-i18n-manager/main)
-![GitHub last commit (branch)](https://img.shields.io/github/last-commit/8Mi-Tech/yourls-i18n-manager/main)
+![GitHub License](https://img.shields.io/github/license/8Mi-Tech/yourls-i18n-manager?label=开源许可)
+![GitHub tag (with filter)](https://img.shields.io/github/v/release/8Mi-Tech/yourls-i18n-manager?label=正式版)
+![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/8Mi-Tech/yourls-i18n-manager/main?label=更新频率)
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/8Mi-Tech/yourls-i18n-manager/main?label=最后提交)
 
 - 需要安装 [YOURLS](https://yourls.org) 大于或等于`1.91`版本
 - 选择语言切换页面: [:cn:](./zh_CN) / [:us:](./en_US)
