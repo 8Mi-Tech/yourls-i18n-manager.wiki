@@ -8,5 +8,5 @@
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/8Mi-Tech/yourls-i18n-manager/main)
 
 - A multi-language switching system for YOURLS, adapted to the original language rules.
-- Requires [YOURLS](https://yourls.org) `1.91` and above.
+- Requires [YOURLS](https://yourls.org) `1.10` and above.
 - Select language  [:cn:](./zh_CN) / [:us:](./en_US)  to view README.md  
