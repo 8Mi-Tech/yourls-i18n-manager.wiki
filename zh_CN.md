@@ -24,12 +24,14 @@
 ---
 ## 安装教程
 ### PHP功能组件
-需要开启如下功能
+#### 需要开启如下功能
 - `curl`
-### 初始化：
-- 先修改`<yourls-path>/user/config.php`
-- 搜索关键词 `YOURLS_LANG`
-- 并整行替换成如下内容
+#### 需解禁指令（指使用宝塔，1Panel的站长）
+- `symlink`
+### 初始化（可选）：
+1. 先修改`<yourls-path>/user/config.php`
+2. 搜索关键词 `YOURLS_LANG`
+3. 并整行替换成如下内容
 ```php
 define( 'YOURLS_LANG', str_replace('-', '_', current(explode(',', isset($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? $_SERVER['HTTP_ACCEPT_LANGUAGE'] : ''))) );
 ```
@@ -38,7 +40,10 @@ define( 'YOURLS_LANG', str_replace('-', '_', current(explode(',', isset($_SERVER
 ```bash
 cd <yourls路径>/user/plugins #进入插件文件夹
 mkdir yourls-i18n-manager ; cd yourls-i18n-manager
-wget -Oplugin.php https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/plugin.php
+wget -O plugin.php https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/plugin.php
+#中文还需要额外输入如下指令
+mkdir languages
+wget -O languages/i18n_manager-zh_CN.mo https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/languages/i18n_manager-zh_CN.mo
 ```
 ### 启动插件
 - 到这一步了，还不知道怎么启动插件吗
