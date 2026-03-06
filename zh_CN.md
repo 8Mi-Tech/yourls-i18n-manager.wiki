@@ -46,6 +46,13 @@ wget -O plugin.php https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/plug
 mkdir languages
 wget -O languages/i18n_manager-zh_CN.mo https://github.com/8Mi-Tech/yourls-i18n-manager/raw/main/languages/i18n_manager-zh_CN.mo
 ```
+#### 宝塔环境下
+- 接上面的`Linux直接安装` 继续执行如下内容
+```bash
+cd <yourls路径>/user/plugins
+sudo chown -R www:www yourls-i18n-manager
+sudo chmod -R 755 yourls-i18n-manager
+```
 ### 启动插件
 - 到这一步了，还不知道怎么启动插件吗
 - 只要是下载成功，我相信你们是能加载成功插件的
